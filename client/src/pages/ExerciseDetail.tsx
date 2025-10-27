@@ -79,6 +79,7 @@ export default function ExerciseDetail() {
     },
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['/api/exercises', exerciseId] });
+      queryClient.invalidateQueries({ queryKey: ['/api/exercises'] });
     },
   });
 

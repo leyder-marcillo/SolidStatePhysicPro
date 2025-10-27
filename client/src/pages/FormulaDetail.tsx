@@ -78,6 +78,7 @@ export default function FormulaDetail() {
     },
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['/api/formulas', formulaId] });
+      queryClient.invalidateQueries({ queryKey: ['/api/formulas'] });
     },
   });
 
